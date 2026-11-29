@@ -1,0 +1,2289 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SB ऑनलाईन सर्व्हिसेस | ग्राहक सेवा केंद्र (SB Online Services)</title>
+  <meta name="description" content="SB ऑनलाईन सर्व्हिसेस - ग्राहक सेवा केंद्र (आपले सरकार, CSC, MahaOnline, Aadhaar). सर्व शासकीय दाखले, ७/१२, पॅन कार्ड, वीज बिल भरणा व झेरॉक्स सेवा. संपर्क: 8087010558" />
+
+  <!-- Google Fonts: Noto Sans Devanagari for authentic Marathi signboard typography + Poppins for crisp English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       SB ONLINE SERVICES - SIGNBOARD BRAND STYLESHEET (ps- scoped, direct hex)
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body.ps-body {
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      background-color: #FDF8C4;
+      color: #141414;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Top Official Partner Strip */
+    .ps-top-strip {
+      background-color: #FFFFFF;
+      border-bottom: 3px solid #C8191E;
+      padding: 8px 0;
+    }
+
+    .ps-partner-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #FDF8C4;
+      border: 1.5px solid #E5D65C;
+      border-radius: 50px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #141414;
+      white-space: nowrap;
+    }
+
+    /* Navbar */
+    .ps-navbar {
+      background-color: #F7EB6B;
+      border-bottom: 2px solid #E3D34A;
+      box-shadow: 0 4px 14px rgba(82, 20, 56, 0.08);
+      padding: 10px 0;
+    }
+
+    .ps-toggler {
+      border: 2px solid #521438;
+      border-radius: 10px;
+      padding: 8px 10px;
+      background-color: #FDF8C4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .ps-toggler:focus {
+      box-shadow: 0 0 0 0.2rem rgba(200, 25, 30, 0.22);
+      outline: none;
+    }
+
+    .ps-hamburger-bars {
+      width: 24px;
+      height: 18px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .ps-hamburger-bars span {
+      display: block;
+      width: 100%;
+      height: 3px;
+      background-color: #521438;
+      border-radius: 3px;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease, background-color 0.2s ease;
+      transform-origin: center;
+    }
+
+    .ps-toggler.ps-open {
+      background-color: #C8191E;
+      border-color: #C8191E;
+    }
+
+    .ps-toggler.ps-open .ps-hamburger-bars span {
+      background-color: #FFFFFF;
+    }
+
+    .ps-toggler.ps-open .ps-hamburger-bars span:nth-child(1) {
+      transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .ps-toggler.ps-open .ps-hamburger-bars span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .ps-toggler.ps-open .ps-hamburger-bars span:nth-child(3) {
+      transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    @media (max-width: 991.98px) {
+      #psNavMenu {
+        display: block;
+        width: 100%;
+        flex-basis: 100%;
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transform: translateY(-8px);
+        pointer-events: none;
+        transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease, transform 0.3s ease;
+      }
+
+      #psNavMenu.ps-menu-open {
+        max-height: 340px;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+    }
+
+    .ps-nav-link {
+      color: #141414 !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 8px 14px !important;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .ps-nav-link:hover,
+    .ps-nav-link:focus {
+      background-color: #C8191E;
+      color: #FFFFFF !important;
+    }
+
+    /* Hero Section matching the Signboard */
+    .ps-hero-section {
+      background: radial-gradient(circle at 82% 28%, #FFFDF0 0%, #F7EB6B 48%, #EFE052 100%);
+      border-bottom: 4px solid #C8191E;
+      padding: 28px 0 42px;
+      position: relative;
+    }
+
+    /* White Curved Partner Header Pill from Top of Signboard */
+    .ps-board-partner-capsule {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F7F7 100%);
+      border: 2px solid #E2D98B;
+      border-radius: 40px;
+      padding: 12px 20px;
+      box-shadow: 0 8px 22px rgba(20, 20, 20, 0.08);
+      margin-bottom: 24px;
+    }
+
+    .ps-partner-badge-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 14px;
+      background-color: #FFFFFF;
+      border: 1px solid #EDEDED;
+      height: 100%;
+    }
+
+    /* Main Signboard Title & SB Emblem */
+    .ps-brand-title-mr {
+      color: #C8191E;
+      font-weight: 900;
+      font-size: clamp(2.1rem, 5vw, 3.65rem);
+      line-height: 1.12;
+      text-shadow: 2px 2px 0px #FFFFFF, 0 4px 10px rgba(200, 25, 30, 0.16);
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    .ps-brand-title-en {
+      color: #521438;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    /* Deep Maroon / Plum Gradient Ribbon Banner ("ग्राहक सेवा केंद्र") */
+    .ps-grahak-banner {
+      background: linear-gradient(90deg, #521438 0%, #9E1B24 55%, #C8191E 100%);
+      color: #FFFFFF;
+      border-radius: 0 38px 38px 0;
+      border-left: 6px solid #FFFFFF;
+      padding: 14px 28px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 10px 24px rgba(82, 20, 56, 0.28);
+      margin: 16px 0 20px;
+      position: relative;
+    }
+
+    .ps-grahak-banner-title {
+      font-size: clamp(1.45rem, 3.3vw, 2.25rem);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .ps-grahak-banner-sub {
+      background-color: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+
+    /* Action Buttons */
+    .ps-btn-call {
+      background-color: #141414;
+      color: #F7EB6B;
+      border: 2px solid #141414;
+      font-weight: 800;
+      border-radius: 14px;
+      padding: 12px 22px;
+      font-size: 1.05rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 16px rgba(20, 20, 20, 0.2);
+    }
+
+    .ps-btn-call:hover {
+      background-color: #C8191E;
+      border-color: #C8191E;
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .ps-btn-whatsapp {
+      background-color: #25D366;
+      color: #141414;
+      border: 2px solid #1DA851;
+      font-weight: 800;
+      border-radius: 14px;
+      padding: 12px 22px;
+      font-size: 1.05rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.28);
+    }
+
+    .ps-btn-whatsapp:hover {
+      background-color: #1EBE5D;
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* Hero Signboard Contact & SBI CSP Card */
+    .ps-hero-info-card {
+      background-color: #FFFFFF;
+      border: 3px solid #C8191E;
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(82, 20, 56, 0.14);
+    }
+
+    .ps-sbi-strip {
+      background: linear-gradient(90deg, #F0F7FF 0%, #FFFFFF 100%);
+      border: 2px solid #0054A6;
+      border-radius: 16px;
+      padding: 12px 16px;
+    }
+
+    /* Section Headings */
+    .ps-section-header {
+      background: linear-gradient(90deg, #521438 0%, #9E1B24 55%, #C8191E 100%);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 16px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 20px rgba(82, 20, 56, 0.18);
+    }
+
+    /* Filter & Search Bar */
+    .ps-filter-panel {
+      background-color: #FFFFFF;
+      border: 2px solid #E5D65C;
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 6px 18px rgba(20, 20, 20, 0.05);
+      margin-bottom: 24px;
+    }
+
+    .ps-search-input {
+      border: 2px solid #C8191E;
+      border-radius: 12px;
+      padding: 10px 16px 10px 42px;
+      font-weight: 600;
+      color: #141414;
+      background-color: #FFFDF2;
+    }
+
+    .ps-search-input:focus {
+      box-shadow: 0 0 0 0.2rem rgba(200, 25, 30, 0.2);
+      border-color: #9E1B24;
+      background-color: #FFFFFF;
+      outline: none;
+    }
+
+    .ps-cat-btn {
+      border: 2px solid #E3D34A;
+      background-color: #FDF8C4;
+      color: #141414;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 15px;
+      border-radius: 50px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .ps-cat-btn:hover {
+      border-color: #C8191E;
+      background-color: #F7EB6B;
+    }
+
+    .ps-cat-btn.ps-active {
+      background: linear-gradient(90deg, #521438 0%, #C8191E 100%);
+      color: #FFFFFF;
+      border-color: #521438;
+      box-shadow: 0 4px 12px rgba(200, 25, 30, 0.25);
+    }
+
+    /* Service Cards (Exact Signboard Red Star Bullet + Yellow/White High-Contrast Theme) */
+    .ps-service-card {
+      background-color: #FFFFFF;
+      border: 2px solid #E6D865;
+      border-radius: 18px;
+      padding: 16px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.22s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ps-service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(180deg, #C8191E 0%, #521438 100%);
+    }
+
+    .ps-service-card:hover {
+      transform: translateY(-4px);
+      border-color: #C8191E;
+      background-color: #FFFDF0;
+      box-shadow: 0 12px 24px rgba(82, 20, 56, 0.14);
+    }
+
+    .ps-service-number {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background-color: #F7EB6B;
+      color: #141414;
+      border: 1px solid #D9C83B;
+      border-radius: 8px;
+      padding: 2px 8px;
+    }
+
+    .ps-star-bullet {
+      color: #C8191E;
+      font-size: 1.15rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .ps-service-title-mr {
+      color: #141414;
+      font-weight: 800;
+      font-size: 1.12rem;
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    .ps-service-title-en {
+      color: #521438;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 0.82rem;
+      margin-top: 2px;
+    }
+
+    .ps-card-action-row {
+      border-top: 1px dashed #E0D578;
+      padding-top: 10px;
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ps-mini-doc-btn {
+      background-color: #FDF8C4;
+      color: #141414;
+      border: 1px solid #D6C642;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      transition: all 0.15s ease;
+    }
+
+    .ps-mini-doc-btn:hover {
+      background-color: #C8191E;
+      color: #FFFFFF;
+      border-color: #C8191E;
+    }
+
+    .ps-mini-wa-btn {
+      background-color: #25D366;
+      color: #141414;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+
+    .ps-mini-wa-btn:hover {
+      background-color: #1EBE5D;
+      color: #FFFFFF;
+    }
+
+    /* SBI Kiosk Banking Spotlight Section */
+    .ps-sbi-section {
+      background-color: #FFFFFF;
+      border-top: 3px solid #0054A6;
+      border-bottom: 3px solid #C8191E;
+      padding: 42px 0;
+    }
+
+    .ps-sbi-feature-box {
+      background-color: #F4F9FF;
+      border: 2px solid #0054A6;
+      border-radius: 18px;
+      padding: 20px;
+      height: 100%;
+    }
+
+    .ps-step-circle {
+      width: 42px;
+      height: 42px;
+      min-width: 42px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    /* Contact & Quick Inquiry Section */
+    .ps-contact-section {
+      background: linear-gradient(180deg, #F7EB6B 0%, #EFE052 100%);
+      padding: 46px 0;
+      border-top: 3px solid #C8191E;
+    }
+
+    .ps-contact-card {
+      background-color: #FFFFFF;
+      border: 3px solid #521438;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 12px 30px rgba(82, 20, 56, 0.14);
+    }
+
+    .ps-phone-display {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      color: #141414;
+      letter-spacing: 1px;
+      text-decoration: none;
+    }
+
+    .ps-phone-display:hover {
+      color: #C8191E;
+    }
+
+    /* Modal Styling */
+    .ps-modal-header {
+      background: linear-gradient(90deg, #521438 0%, #9E1B24 55%, #C8191E 100%);
+      color: #FFFFFF;
+      border-bottom: 3px solid #F7EB6B;
+    }
+
+    /* Highlighted Divyang / UDID Section */
+    .ps-udid-section {
+      background: linear-gradient(180deg, #FFFDF0 0%, #FDF8C4 100%);
+      border-top: 4px solid #521438;
+      border-bottom: 4px solid #C8191E;
+      padding: 46px 0;
+    }
+
+    .ps-udid-main-card {
+      background-color: #FFFFFF;
+      border: 3px solid #C8191E;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 32px rgba(82, 20, 56, 0.14);
+    }
+
+    .ps-udid-banner {
+      background: linear-gradient(90deg, #521438 0%, #9E1B24 55%, #C8191E 100%);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 18px 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 20px rgba(82, 20, 56, 0.2);
+    }
+
+    .ps-udid-type-item {
+      background-color: #FFFDF5;
+      border: 1.5px solid #E5D65C;
+      border-radius: 12px;
+      padding: 9px 12px;
+      height: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      transition: all 0.18s ease;
+    }
+
+    .ps-udid-type-item:hover {
+      border-color: #C8191E;
+      background-color: #FDF8C4;
+      transform: translateY(-2px);
+    }
+
+    .ps-udid-num-badge {
+      background-color: #521438;
+      color: #F7EB6B;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 0.75rem;
+      min-width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .ps-udid-docs-box {
+      background: linear-gradient(180deg, #FDF8C4 0%, #F7EB6B 100%);
+      border: 2.5px solid #521438;
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    /* Urgent Passport Size Photo 6-Grid Studio Section */
+    .ps-photo-section {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF2 100%);
+      border-top: 3px solid #E5D65C;
+      border-bottom: 4px solid #521438;
+      padding: 46px 0;
+    }
+
+    .ps-photo-sheet-card {
+      background-color: #FFFFFF;
+      border: 3px solid #521438;
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(82, 20, 56, 0.12);
+    }
+
+    .ps-photo-grid-frame {
+      background-color: #F8F9FA;
+      border: 2px dashed #C8191E;
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .ps-passport-tile {
+      background-color: #FFFFFF;
+      border: 2px solid #141414;
+      border-radius: 10px;
+      padding: 6px;
+      box-shadow: 0 4px 10px rgba(20, 20, 20, 0.08);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      position: relative;
+      height: 100%;
+    }
+
+    .ps-passport-tile:hover {
+      transform: translateY(-3px);
+      border-color: #C8191E;
+    }
+
+    .ps-passport-img-wrap {
+      width: 100%;
+      aspect-ratio: 35 / 45;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #D1D5DB;
+      position: relative;
+    }
+
+    .ps-passport-img-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .ps-passport-crop-tag {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #521438;
+      background-color: #FDF8C4;
+      border: 1px solid #E5D65C;
+      border-radius: 6px;
+      padding: 2px 6px;
+      margin-top: 6px;
+      text-align: center;
+    }
+
+    /* Footer */
+    .ps-footer {
+      background-color: #141414;
+      color: #FDF8C4;
+      border-top: 5px solid #C8191E;
+      padding: 32px 0 84px;
+    }
+
+    /* Floating Bottom-Right Circular WhatsApp & Call Buttons (Mobile View) */
+    .ps-floating-actions {
+      position: fixed;
+      bottom: 72px;
+      right: 16px;
+      z-index: 1040;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    @media (max-width: 767.98px) {
+      .ps-floating-actions {
+        display: flex;
+      }
+    }
+
+    .ps-fab-btn {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      min-height: 56px;
+      max-width: 56px;
+      max-height: 56px;
+      aspect-ratio: 1 / 1;
+      padding: 0;
+      margin: 0;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      line-height: 1;
+      text-decoration: none;
+      font-size: 1.45rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .ps-fab-btn i {
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ps-fab-btn:active {
+      transform: scale(0.94);
+    }
+
+    .ps-fab-whatsapp {
+      background-color: #25D366;
+      color: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.42);
+    }
+
+    .ps-fab-whatsapp:hover,
+    .ps-fab-whatsapp:focus {
+      color: #FFFFFF;
+    }
+
+    .ps-fab-call {
+      background-color: #C8191E;
+      color: #FFFFFF;
+      border: 2px solid #F7EB6B;
+      box-shadow: 0 6px 18px rgba(200, 25, 30, 0.4);
+    }
+
+    .ps-fab-call:hover,
+    .ps-fab-call:focus {
+      color: #FFFFFF;
+    }
+
+    /* Toast Notification */
+    .ps-toast-box {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 1080;
+      background-color: #141414;
+      color: #F7EB6B;
+      border: 2px solid #F7EB6B;
+      border-radius: 14px;
+      padding: 12px 18px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      display: none;
+    }
+  </style>
+</head>
+<body class="ps-body">
+
+  <!-- Toast Message Box (Replaces alert) -->
+  <div id="psToast" class="ps-toast-box" role="status" aria-live="polite"></div>
+
+  <!-- Top Authorized Portal Strip -->
+  <div class="ps-top-strip">
+    <div class="container">
+      <div class="d-flex flex-nowrap align-items-center justify-content-start justify-content-md-between gap-1 gap-sm-2 overflow-auto">
+        <div class="d-flex flex-nowrap align-items-center gap-1 gap-sm-2">
+          <span class="ps-partner-pill px-2 px-sm-3" style="font-size: 0.72rem;">
+            <span style="color:#16803C;">●</span> आपले सरकार (Aaple Sarkar)
+          </span>
+          <span class="ps-partner-pill px-2 px-sm-3" style="font-size: 0.72rem;">
+            <span style="color:#0054A6;">●</span> CSC e-Governance
+          </span>
+          <span class="ps-partner-pill d-none d-sm-inline-flex">
+            <span style="color:#E67E22;">●</span> MahaOnline
+          </span>
+          <span class="ps-partner-pill d-none d-md-inline-flex">
+            <span style="color:#C8191E;">●</span> AADHAAR सेवा
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="navbar navbar-expand-lg sticky-top ps-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="#top">
+        <!-- Custom SVG SB Circular Swoosh Emblem matching signboard -->
+        <svg width="48" height="48" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="psSwooshGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E42320" />
+              <stop offset="50%" stop-color="#F59E0B" />
+              <stop offset="100%" stop-color="#521438" />
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#E5D65C" stroke-width="2" />
+          <path d="M 16 62 A 44 44 0 0 1 102 45 A 40 40 0 0 0 22 65 Z" fill="#C8191E" />
+          <path d="M 104 58 A 44 44 0 0 1 18 75 A 40 40 0 0 0 98 55 Z" fill="url(#psSwooshGrad)" />
+          <text x="60" y="73" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="38" fill="#C8191E" letter-spacing="-1">SB</text>
+        </svg>
+        <div>
+          <div class="fw-bolder lh-1" style="color:#C8191E; font-size:1.15rem;">SB ऑनलाईन सर्व्हिसेस</div>
+          <div class="fw-bold" style="color:#521438; font-size:0.75rem;">ग्राहक सेवा केंद्र • आपले सरकार</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler ps-toggler d-lg-none" id="psNavToggler" type="button" aria-controls="psNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="ps-hamburger-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <div class="navbar-collapse" id="psNavMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 mt-3 mt-lg-0 pb-2 pb-lg-0">
+          <li class="nav-item"><a class="nav-link ps-nav-link" href="#udid-section">दिव्यांग (UDID) सेवा</a></li>
+          <li class="nav-item"><a class="nav-link ps-nav-link" href="#passport-photo-section">पासपोर्ट फोटो</a></li>
+          <li class="nav-item"><a class="nav-link ps-nav-link" href="#services-section">सर्व सेवा (Services)</a></li>
+          <li class="nav-item"><a class="nav-link ps-nav-link" href="#sbi-banking-section">वीज बिल व प्रक्रिया</a></li>
+          <li class="nav-item"><a class="nav-link ps-nav-link" href="#contact-section">संपर्क व पत्ता</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a href="tel:+918087010558" class="btn btn-sm fw-bold px-3 py-2 rounded-pill" style="background-color:#C8191E; color:#FFFFFF;">
+              <i class="bi bi-telephone-fill me-1"></i> 8087010558
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION (Authentic Signboard Visual Identity) -->
+  <header id="top" class="ps-hero-section">
+    <div class="container">
+
+      <!-- Top White Curved Capsule replicating the top header of the physical signboard -->
+      <div class="ps-board-partner-capsule">
+        <div class="row g-2 align-items-center text-center">
+          <!-- Aaple Sarkar -->
+          <div class="col-6 col-md-4">
+            <div class="ps-partner-badge-box">
+              <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="30" fill="#FFF8E7" stroke="#E67E22" stroke-width="2" />
+                <path d="M14 44 Q32 34 50 44" stroke="#16803C" stroke-width="4" fill="none" stroke-linecap="round" />
+                <path d="M18 49 Q32 41 46 49" stroke="#E67E22" stroke-width="3" fill="none" stroke-linecap="round" />
+                <polygon points="32,14 22,34 42,34" fill="#D97706" />
+              </svg>
+              <div class="text-start lh-1">
+                <div class="fw-bolder" style="color:#16803C; font-size:0.92rem;">आपले सरकार</div>
+                <div class="fw-bold" style="color:#C8191E; font-size:0.68rem;">Aaple Sarkar Kendra</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSC & MahaOnline -->
+          <div class="col-6 col-md-4">
+            <div class="ps-partner-badge-box">
+              <div class="px-2 py-1 rounded fw-black" style="background-color:#0054A6; color:#FFFFFF; font-family:'Poppins',sans-serif; font-weight:800; font-size:0.95rem;">
+                CSC
+              </div>
+              <div class="text-start lh-1">
+                <div class="fw-bolder" style="color:#16803C; font-size:0.88rem;">MahaOnline</div>
+                <div class="text-muted fw-semibold" style="font-size:0.65rem;">e-Governance Services</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AADHAAR -->
+          <div class="col-12 col-md-4">
+            <div class="ps-partner-badge-box">
+              <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M14 40 A18 18 0 0 1 50 40" fill="none" stroke="#F59E0B" stroke-width="4" stroke-dasharray="6 4" />
+                <path d="M20 42 A12 12 0 0 1 44 42" fill="none" stroke="#C8191E" stroke-width="3.5" />
+                <path d="M26 44 A6 6 0 0 1 38 44" fill="none" stroke="#C8191E" stroke-width="3" />
+              </svg>
+              <div class="text-start lh-1">
+                <div class="fw-bolder" style="color:#C8191E; font-family:'Poppins',sans-serif; font-size:0.92rem;">AADHAAR</div>
+                <div class="text-muted fw-semibold" style="font-size:0.65rem;">आधार प्रिंट व सेवा</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Signboard Hero Content -->
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <!-- Large Signboard SB Emblem -->
+            <svg width="92" height="92" viewBox="0 0 140 140" class="flex-shrink-0" aria-label="SB Online Services Logo">
+              <defs>
+                <linearGradient id="psHeroSwoosh" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#C8191E" />
+                  <stop offset="55%" stop-color="#F59E0B" />
+                  <stop offset="100%" stop-color="#521438" />
+                </linearGradient>
+              </defs>
+              <circle cx="70" cy="70" r="66" fill="#FFFFFF" stroke="#E5D65C" stroke-width="3" />
+              <path d="M 14 72 A 56 56 0 0 1 122 50 A 50 50 0 0 0 22 76 Z" fill="#C8191E" />
+              <path d="M 126 68 A 56 56 0 0 1 18 90 A 50 50 0 0 0 118 64 Z" fill="url(#psHeroSwoosh)" />
+              <text x="70" y="86" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="900" font-size="46" fill="#C8191E" letter-spacing="-1">SB</text>
+            </svg>
+
+            <div>
+              <h1 class="ps-brand-title-mr">ऑनलाईन सर्व्हिसेस</h1>
+              <div class="ps-brand-title-en">SB ONLINE SERVICES • DIGITAL SEVA</div>
+            </div>
+          </div>
+
+          <!-- Deep Maroon / Plum Gradient Ribbon Banner ("ग्राहक सेवा केंद्र") -->
+          <div class="ps-grahak-banner">
+            <h2 class="ps-grahak-banner-title">ग्राहक सेवा केंद्र</h2>
+            <span class="ps-grahak-banner-sub">Customer Service Center (CSC)</span>
+          </div>
+
+          <div class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-3 mb-3 fw-bold small" style="background-color:#FFFFFF; border:2px solid #C8191E; color:#141414;">
+            <i class="bi bi-geo-alt-fill fs-6" style="color:#C8191E;"></i>
+            <span>पत्ता: पंचायत समिती समोर, 3 नं शाळा, चाळीसगाव</span>
+          </div>
+
+          <p class="fw-semibold fs-5 mb-4" style="color:#141414;">
+            सर्व प्रकारचे शासकीय दाखले, डिजिटल ७/१२ उतारा, पॅन कार्ड, आयुष्मान भारत / आभा कार्ड, वीज बिल भरणा, झेरॉक्स व पासपोर्ट फोटो एकाच छताखाली जलद आणि विश्वासार्ह सेवा!
+          </p>
+
+          <!-- Primary Call & WhatsApp CTAs -->
+          <div class="d-flex flex-wrap align-items-center gap-3">
+            <a href="tel:+918087010558" class="ps-btn-call">
+              <i class="bi bi-telephone-outbound-fill fs-5"></i>
+              <span>कॉल करा: 8087010558</span>
+            </a>
+            <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp">
+              <i class="bi bi-whatsapp fs-5"></i>
+              <span>WhatsApp चौकशी</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Quick Highlights & Signboard Summary Card -->
+        <div class="col-lg-5">
+          <div class="ps-hero-info-card">
+            <div class="d-flex align-items-center justify-content-between border-bottom pb-3 mb-3">
+              <div>
+                <span class="badge rounded-pill mb-1" style="background-color:#C8191E; color:#FFFFFF;">अधिकृत केंद्र</span>
+                <h3 class="h5 fw-bolder mb-0" style="color:#141414;">त्वरित सेवा व कागदपत्र तपासणी</h3>
+              </div>
+              <div class="text-end">
+                <div class="fw-black fs-4 lh-1" style="color:#C8191E;">२५+</div>
+                <div class="small fw-bold text-muted">डिजिटल सेवा</div>
+              </div>
+            </div>
+
+            <div class="row g-2">
+              <div class="col-12">
+                <a href="#udid-section" class="text-decoration-none d-block p-2 rounded-3" style="background: linear-gradient(90deg, #521438 0%, #9E1B24 60%, #C8191E 100%); color:#FFFFFF; border:1.5px solid #F7EB6B;">
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                      <div class="fw-bolder small" style="color:#F7EB6B;">★ प्रमुख विशेष सेवा (Major Highlighted Service)</div>
+                      <div class="fw-bold small">दिव्यांग (UDID - Handicap) चे सर्व प्रकारचे कामे करून मिळेल</div>
+                    </div>
+                    <i class="bi bi-arrow-down-circle-fill fs-5" style="color:#F7EB6B;"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C;">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ जमीन व महसूल</div>
+                  <div class="small text-muted">डिजिटल ७/१२, खाते उतारा, वारस नोंदणी</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C;">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ कार्ड व योजना</div>
+                  <div class="small text-muted">आयुष्मान, आभा, ई-श्रम, पॅन, पी.एम. किसान</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C;">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ प्रिंट व ऑफिस</div>
+                  <div class="small text-muted">कलर झेरॉक्स, लॅमिनेशन, स्टॅम्प टायपिंग</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C; cursor:pointer;" onclick="psOpenServiceModal(23)" role="button" tabindex="0">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ अर्जंट पासपोर्ट साईज फोटो</div>
+                  <div class="small text-muted">अवघ्या ५ मिनिटांत अर्जंट फोटो प्रिंट</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C;">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ शासकीय दाखले</div>
+                  <div class="small text-muted">उत्पन्न, कास्ट, डोमिसाईल, विवाह व गॅझेट</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 rounded-3 h-100" style="background-color:#FDF8C4; border:1px solid #E5D65C;">
+                  <div class="fw-bold small" style="color:#C8191E;">✱ वीज बिल भरणा</div>
+                  <div class="small text-muted">महावितरण वीज बिल व त्वरित पावती</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAJOR HIGHLIGHTED SECTION: DIVYANG (UDID - HANDICAP) SERVICES -->
+  <section id="udid-section" class="ps-udid-section">
+    <div class="container">
+      <div class="ps-udid-main-card p-3 p-md-4">
+        <!-- Highlighted Banner Header -->
+        <div class="ps-udid-banner d-flex flex-wrap align-items-center justify-content-between gap-3 p-3 p-md-4">
+          <div class="w-100">
+            <span class="badge rounded-3 px-2 px-sm-3 py-1 mb-2 fw-bolder text-wrap text-start lh-sm" style="background-color:#F7EB6B; color:#141414; font-size:0.74rem; max-width:100%;">
+              <i class="bi bi-star-fill me-1" style="color:#C8191E;"></i> प्रमुख विशेष विभाग • UDID कार्ड व प्रमाणपत्र
+            </span>
+            <h2 class="h3 fw-bolder mb-1 text-white">दिव्यांग (UDID - Handicap) चे सर्व प्रकारचे कामे करून मिळेल</h2>
+            <p class="mb-0 small fw-semibold" style="color:#FDF8C4;">
+              दिव्यांगत्वाचे प्रकार (दिव्यांग व्यक्ती अधिकार अधिनियम २०१६ नुसार) — नवीन UDID नोंदणी, दुरुस्ती व कार्ड प्रिंट
+            </p>
+          </div>
+          <div class="d-flex flex-column flex-sm-row flex-wrap gap-2 w-100">
+            <button type="button" class="btn fw-bolder rounded-pill px-3 px-sm-4 py-2 shadow-sm text-center" style="background-color:#F7EB6B; color:#141414; border:2px solid #FFFFFF; font-size:0.9rem;" data-bs-toggle="modal" data-bs-target="#psUdidTypesModal">
+              <i class="bi bi-list-check me-1" style="color:#C8191E;"></i> दिव्यांगत्वाचे २१ प्रकार पहा (View All 21 Types)
+            </button>
+            <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97%20(UDID%20-%20Handicap)%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%20/%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp justify-content-center py-2 px-3" style="font-size:0.9rem;">
+              <i class="bi bi-whatsapp fs-5"></i>
+              <span>UDID साठी WhatsApp करा</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Required Documents Box (लागणारे कागदपत्र - Document List) -->
+        <div class="ps-udid-docs-box">
+          <div class="row align-items-center g-3">
+            <div class="col-lg-8">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <h4 class="h5 fw-bolder mb-0" style="color:#C8191E;">
+                  <i class="bi bi-file-earmark-text-fill me-1"></i> लागणारे कागदपत्र (Document List):
+                </h4>
+                <button type="button" class="btn btn-sm fw-bold rounded-pill px-3" style="background-color:#521438; color:#F7EB6B;" data-bs-toggle="modal" data-bs-target="#psUdidTypesModal">
+                  <i class="bi bi-eye-fill me-1"></i> सर्व २१ दिव्यांग प्रकार यादी
+                </button>
+              </div>
+              <div class="row g-2">
+                <div class="col-12">
+                  <div class="p-2 rounded-3 bg-white border fw-bold small" style="border-color:#521438 !important;">
+                    <span class="badge me-1" style="background-color:#C8191E; color:#FFFFFF;">१</span>
+                    आधार कार्ड व (आधार कार्ड ला लिंक असलेला मोबाइल नंबर)
+                  </div>
+                </div>
+                <div class="col-sm-5">
+                  <div class="p-2 rounded-3 bg-white border fw-bold small" style="border-color:#521438 !important;">
+                    <span class="badge me-1" style="background-color:#C8191E; color:#FFFFFF;">२</span>
+                    पासपोर्ट फोटो
+                  </div>
+                </div>
+                <div class="col-sm-7">
+                  <div class="p-2 rounded-3 bg-white border fw-bold small" style="border-color:#521438 !important;">
+                    <span class="badge me-1" style="background-color:#C8191E; color:#FFFFFF;">३</span>
+                    जुने दिव्यांग प्रमाणपत्र (असल्यास)
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <div class="p-3 rounded-4 bg-white border border-2 text-center" style="border-color:#C8191E !important;">
+                <div class="fw-bolder small mb-1" style="color:#521438;">SB ऑनलाईन सर्व्हिसेस, चाळीसगाव</div>
+                <div class="fw-black fs-5 mb-2" style="color:#141414;">मो. 8087010558</div>
+                <div class="d-grid gap-2">
+                  <a href="tel:+918087010558" class="btn btn-sm fw-bold rounded-pill py-2" style="background-color:#141414; color:#F7EB6B;">
+                    <i class="bi bi-telephone-fill me-1"></i> थेट कॉल करा
+                  </a>
+                  <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97%20(UDID%20-%20Handicap)%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80%20%E0%A4%95%E0%A4%BE%E0%A4%97%E0%A4%A6%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%20%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%9A%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87%E0%A4%A4." target="_blank" rel="noopener noreferrer" class="btn btn-sm fw-bold rounded-pill py-2" style="background-color:#25D366; color:#141414;">
+                    <i class="bi bi-whatsapp me-1"></i> कागदपत्रे पाठवा
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENT PASSPORT SIZE PHOTO 6-GRID STUDIO SECTION -->
+  <section id="passport-photo-section" class="ps-photo-section">
+    <div class="container">
+      <div class="ps-photo-sheet-card">
+        <div class="row align-items-center g-4">
+          <!-- Left Info & Features -->
+          <div class="col-lg-5">
+            <span class="badge rounded-pill px-3 py-2 mb-2 fw-bold" style="background-color:#C8191E; color:#FFFFFF;">
+              <i class="bi bi-camera-fill me-1"></i> अवघ्या ५ मिनिटांत रेडी • Express Photo Print
+            </span>
+            <h2 class="h3 fw-bolder mb-2" style="color:#521438;">अर्जंट पासपोर्ट साईज फोटो</h2>
+            <p class="fw-semibold text-dark mb-3">
+              सर्व शासकीय अर्ज, पॅन कार्ड, पासपोर्ट, शाळा-कॉलेज प्रवेश व नोकरीच्या अर्जासाठी उच्च दर्जाचे ग्लॉसी पासपोर्ट साईज फोटो अवघ्या ५ मिनिटांत प्रिंट करून मिळतील.
+            </p>
+
+            <div class="d-flex flex-column gap-2 mb-4 small fw-bold">
+              <div class="p-2 rounded-3" style="background-color:#FDF8C4; border:1.5px solid #E5D65C;">
+                <i class="bi bi-check-circle-fill me-1" style="color:#16803C;"></i>
+                स्टँडर्ड पासपोर्ट साईज (3.5 cm × 4.5 cm) व स्टॅम्प साईज
+              </div>
+              <div class="p-2 rounded-3" style="background-color:#FDF8C4; border:1.5px solid #E5D65C;">
+                <i class="bi bi-check-circle-fill me-1" style="color:#16803C;"></i>
+                पांढरे (White) किंवा निळे (Sky Blue) अधिकृत बॅकग्राऊंड
+              </div>
+              <div class="p-2 rounded-3" style="background-color:#FDF8C4; border:1.5px solid #E5D65C;">
+                <i class="bi bi-check-circle-fill me-1" style="color:#16803C;"></i>
+                मोबाईल / WhatsApp वरून पाठवलेल्या फोटोचीही त्वरित प्रिंट
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%82%E0%A4%9F%20%E0%A4%AA%E0%A4%BE%E0%A4%B8%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%20%E0%A4%B8%E0%A4%BE%E0%A4%88%E0%A4%9C%20%E0%A4%AB%E0%A5%8B%E0%A4%9F%E0%A5%8B%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%20%E0%A4%B9%E0%A4%B5%E0%A5%87%20%E0%A4%86%E0%A4%B9%E0%A5%87%E0%A4%A4." target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp flex-grow-1 justify-content-center">
+                <i class="bi bi-whatsapp fs-5"></i>
+                <span>WhatsApp वर फोटो पाठवा</span>
+              </a>
+              <button type="button" class="btn fw-bold rounded-4 px-3 py-2" style="background-color:#141414; color:#F7EB6B;" onclick="psOpenServiceModal(23)">
+                <i class="bi bi-info-circle me-1"></i> तपशील
+              </button>
+            </div>
+          </div>
+
+          <!-- Right 6-Grid Passport Photo Sheet (3x2 Desktop, 2x3 Mobile) -->
+          <div class="col-lg-7">
+            <div class="ps-photo-grid-frame">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                <span class="fw-bolder small" style="color:#C8191E;">
+                  <i class="bi bi-grid-3x2-gap-fill me-1"></i> स्टुडिओ फोटो शीट नमुना (6-Photo Print Sheet)
+                </span>
+                <span class="badge rounded-pill" style="background-color:#521438; color:#F7EB6B; font-family:'Poppins',sans-serif;">
+                  3.5cm × 4.5cm • 300 DPI
+                </span>
+              </div>
+
+              <div class="row g-2 g-sm-3">
+                <!-- Photo Tile 1 (Sky Blue Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 1">
+                        <defs>
+                          <linearGradient id="psPhotoBg1" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#DCEEFF" />
+                            <stop offset="100%" stop-color="#B9DCFC" />
+                          </linearGradient>
+                        </defs>
+                        <rect width="140" height="180" fill="url(#psPhotoBg1)" />
+                        <!-- Standard User Profile Head & Shoulders Silhouette -->
+                        <circle cx="70" cy="68" r="26" fill="#475569" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#475569" />
+                        <!-- Crop Marks -->
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#1 • 3.5×4.5 cm</div>
+                  </div>
+                </div>
+
+                <!-- Photo Tile 2 (Clean White Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 2">
+                        <rect width="140" height="180" fill="#F8FAFC" />
+                        <circle cx="70" cy="68" r="26" fill="#64748B" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#64748B" />
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#2 • White BG</div>
+                  </div>
+                </div>
+
+                <!-- Photo Tile 3 (Sky Blue Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 3">
+                        <rect width="140" height="180" fill="url(#psPhotoBg1)" />
+                        <circle cx="70" cy="68" r="26" fill="#475569" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#475569" />
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#3 • Blue BG</div>
+                  </div>
+                </div>
+
+                <!-- Photo Tile 4 (Clean White Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 4">
+                        <rect width="140" height="180" fill="#F8FAFC" />
+                        <circle cx="70" cy="68" r="26" fill="#64748B" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#64748B" />
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#4 • PAN / Form</div>
+                  </div>
+                </div>
+
+                <!-- Photo Tile 5 (Sky Blue Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 5">
+                        <rect width="140" height="180" fill="url(#psPhotoBg1)" />
+                        <circle cx="70" cy="68" r="26" fill="#475569" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#475569" />
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#5 • Glossy Paper</div>
+                  </div>
+                </div>
+
+                <!-- Photo Tile 6 (Clean White Studio BG) -->
+                <div class="col-6 col-md-4">
+                  <div class="ps-passport-tile">
+                    <div class="ps-passport-img-wrap">
+                      <svg viewBox="0 0 140 180" role="img" aria-label="Passport Photo Sample 6">
+                        <rect width="140" height="180" fill="#F8FAFC" />
+                        <circle cx="70" cy="68" r="26" fill="#64748B" />
+                        <path d="M22 176 C24 134, 46 114, 70 114 C94 114, 116 134, 118 176 Z" fill="#64748B" />
+                        <path d="M6 16 V6 H16 M124 6 H134 V16 M6 164 V174 H16 M124 174 H134 V164" stroke="#521438" stroke-width="1.5" fill="none" />
+                      </svg>
+                    </div>
+                    <div class="ps-passport-crop-tag">#6 • 5 Min Ready</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL SERVICES SECTION -->
+  <section id="services-section" class="py-5">
+    <div class="container">
+      <div class="ps-section-header d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <div>
+          <h2 class="h3 fw-bolder mb-1">आमच्या सर्व ऑनलाईन व ग्राहक सेवा</h2>
+          <p class="mb-0 small" style="color:#F7EB6B;">कोणत्याही सेवेवर क्लिक करा आणि आवश्यक कागदपत्रांची यादी व थेट WhatsApp चौकशी करा.</p>
+        </div>
+        <span class="badge rounded-pill px-3 py-2 fs-6" style="background-color:#F7EB6B; color:#141414;" id="psServiceCountBadge">
+          एकूण ३३ सेवा उपलब्ध
+        </span>
+      </div>
+
+      <!-- Search & Category Filter Bar -->
+      <div class="ps-filter-panel">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-5">
+            <div class="position-relative">
+              <i class="bi bi-search position-absolute top-50 translate-middle-y ms-3 fs-5" style="color:#C8191E;"></i>
+              <input
+                type="text"
+                id="psServiceSearch"
+                class="form-control ps-search-input"
+                placeholder="सेवा शोधा... उदा. ७/१२, पॅन कार्ड, कास्ट, उत्पन्न, झेरॉक्स..."
+                aria-label="Search Services"
+              />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="d-flex flex-wrap gap-2 justify-content-lg-end" id="psCategoryButtons">
+              <button type="button" class="ps-cat-btn ps-active" data-category="all">सर्व सेवा (33)</button>
+              <button type="button" class="ps-cat-btn" data-category="certificates">शासकीय दाखले (9)</button>
+              <button type="button" class="ps-cat-btn" data-category="land">जमीन व ७/१२ (3)</button>
+              <button type="button" class="ps-cat-btn" data-category="cards">कार्ड व योजना (11)</button>
+              <button type="button" class="ps-cat-btn" data-category="banking">बिल भरणा (1)</button>
+              <button type="button" class="ps-cat-btn" data-category="print">झेरॉक्स व ऑफिस (9)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Services Grid -->
+      <div class="row g-3" id="psServicesGrid">
+        <!-- Populated cleanly via JavaScript with all signboard services -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="psEmptyState" class="text-center py-5 d-none">
+        <div class="p-4 rounded-4 bg-white border border-2 d-inline-block" style="border-color:#C8191E;">
+          <i class="bi bi-search fs-1" style="color:#C8191E;"></i>
+          <h4 class="fw-bold mt-2">तुम्ही शोधलेली सेवा सापडली नाही</h4>
+          <p class="text-muted mb-3">कृपया वेगळा शब्द टाकून शोधा किंवा थेट आम्हाला फोन / WhatsApp करा.</p>
+          <button type="button" class="btn fw-bold px-4 py-2 rounded-pill" style="background-color:#C8191E; color:#FFFFFF;" onclick="psResetFilters()">
+            सर्व सेवा पुन्हा पहा
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UTILITY BILL & PROCESS SECTION -->
+  <section id="sbi-banking-section" class="ps-sbi-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="d-flex align-items-center justify-content-center rounded-circle flex-shrink-0" style="width:56px; height:56px; background-color:#C8191E; color:#F7EB6B;">
+              <i class="bi bi-lightning-charge-fill fs-3"></i>
+            </div>
+            <div>
+              <span class="badge rounded-pill mb-1" style="background-color:#521438; color:#FFFFFF;">ऑनलाईन बिल भरणा केंद्र</span>
+              <h2 class="h3 fw-bolder mb-0" style="color:#C8191E;">वीज बिल भरणा व डिजिटल पावती</h2>
+            </div>
+          </div>
+          <p class="fw-semibold" style="color:#141414;">
+            लांब रांगेत न थांबता तुमच्या गावातच सुरक्षित आणि त्वरित वीज बिल भरणा करा आणि अधिकृत पावती लगेच मिळवा.
+          </p>
+          <div class="row g-3 mt-2">
+            <div class="col-12">
+              <div class="ps-sbi-feature-box" style="background-color:#FFFDF2; border-color:#C8191E;">
+                <div class="fw-bolder fs-5 mb-1" style="color:#E42320;">
+                  <i class="bi bi-lightning-charge-fill me-1"></i> वीज बील भरणा (MSEDCL)
+                </div>
+                <p class="small mb-0 fw-semibold text-dark">महावितरण घरगुती व व्यावसायिक वीज बिल भरणा व त्वरित अधिकृत पावती प्रिंट.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4" style="background-color:#FDF8C4; border:3px solid #C8191E;">
+            <h3 class="h4 fw-bolder mb-3" style="color:#C8191E;">अर्ज करण्यासाठी सोपी ३-पायरी प्रक्रिया</h3>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <span class="ps-step-circle" style="background-color:#521438;">१</span>
+              <div>
+                <h4 class="h6 fw-bolder mb-1">सेवा निवडा व कागदपत्रे तपासा</h4>
+                <p class="small mb-0 fw-semibold">वरील यादीतून हवी असलेली सेवा निवडा आणि लागणारी कागदपत्रे तपासा.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <span class="ps-step-circle" style="background-color:#9E1B24;">२</span>
+              <div>
+                <h4 class="h6 fw-bolder mb-1">WhatsApp वर कागदपत्रे पाठवा किंवा केंद्रावर या</h4>
+                <p class="small mb-0 fw-semibold">थेट 8087010558 या नंबरवर WhatsApp करा किंवा आमच्या ग्राहक सेवा केंद्रावर भेट द्या.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3">
+              <span class="ps-step-circle" style="background-color:#C8191E;">३</span>
+              <div>
+                <h4 class="h6 fw-bolder mb-1">ऑनलाईन नोंदणी व त्वरित पावती / प्रिंट</h4>
+                <p class="small mb-0 fw-semibold">तुमचा अर्ज अधिकृत पोर्टलवर भरून पोचपावती किंवा लॅमिनेटेड कार्ड त्वरित दिले जाईल.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & DIRECT INQUIRY SECTION -->
+  <section id="contact-section" class="ps-contact-section">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="ps-contact-card">
+            <span class="badge rounded-pill px-3 py-2 mb-2" style="background-color:#C8191E; color:#FFFFFF;">थेट संपर्क करा</span>
+            <h2 class="h2 fw-bolder mb-1" style="color:#C8191E;">SB ऑनलाईन सर्व्हिसेस</h2>
+            <h3 class="h5 fw-bold mb-3" style="color:#521438;">ग्राहक सेवा केंद्र (आपले सरकार • CSC • MahaOnline)</h3>
+
+            <div class="p-3 rounded-4 mb-3" style="background-color:#FDF8C4; border:2px solid #E3D34A;">
+              <div class="small fw-bold text-uppercase" style="color:#521438;">मोबाईल व WhatsApp हेल्पलाईन नंबर:</div>
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-1">
+                <a href="tel:+918087010558" class="ps-phone-display">
+                  <i class="bi bi-whatsapp me-1" style="color:#25D366;"></i>8087010558
+                </a>
+                <button type="button" class="btn btn-sm fw-bold rounded-pill px-3 py-2" style="background-color:#141414; color:#F7EB6B;" onclick="psCopyPhoneNumber()">
+                  <i class="bi bi-clipboard-check me-1"></i> नंबर कॉपी करा
+                </button>
+              </div>
+            </div>
+
+            <!-- Physical Address & Google Maps Link -->
+            <div class="p-3 rounded-4 mb-3" style="background-color:#FFFDF2; border:2px solid #C8191E;">
+              <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-2">
+                <div>
+                  <div class="small fw-bold text-uppercase mb-1" style="color:#C8191E;">
+                    <i class="bi bi-geo-alt-fill me-1"></i> केंद्राचा पत्ता (Address):
+                  </div>
+                  <div class="fw-bolder fs-6" style="color:#141414;">
+                    पंचायत समिती समोर, 3 नं शाळा, चाळीसगाव
+                  </div>
+                  <div class="small fw-semibold text-muted">
+                    Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon
+                  </div>
+                </div>
+                <a href="https://maps.app.goo.gl/YNfhJZRBbxy5vbhW7?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn btn-sm fw-bold rounded-pill px-3 py-2 mt-1 mt-sm-0 align-self-stretch align-self-sm-center text-center flex-shrink-0" style="background-color:#C8191E; color:#FFFFFF;">
+                  <i class="bi bi-map-fill me-1"></i> नकाशा (Map)
+                </a>
+              </div>
+            </div>
+
+            <div class="row g-2 mb-4 small fw-bold">
+              <div class="col-sm-6">
+                <div class="p-2 rounded-3 bg-light border">
+                  <i class="bi bi-clock-fill me-1" style="color:#C8191E;"></i> वेळ: सकाळी ९:०० ते रात्री ८:३०
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-2 rounded-3 bg-light border">
+                  <i class="bi bi-calendar-check-fill me-1" style="color:#16803C;"></i> सोमवार ते रविवार सेवा सुरू
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="tel:+918087010558" class="ps-btn-call flex-grow-1 justify-content-center">
+                <i class="bi bi-telephone-fill"></i> आत्ताच कॉल करा
+              </a>
+              <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A4%A4%20%E0%A4%9A%E0%A5%8C%E0%A4%95%E0%A4%B6%E0%A5%80%20%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%9A%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp flex-grow-1 justify-content-center">
+                <i class="bi bi-whatsapp"></i> WhatsApp मेसेज करा
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick WhatsApp Inquiry Form -->
+        <div class="col-lg-6">
+          <div class="ps-contact-card">
+            <h3 class="h4 fw-bolder mb-1" style="color:#521438;">जलद सेवा चौकशी फॉर्म (Quick Inquiry)</h3>
+            <p class="small text-muted fw-semibold mb-3">तुमचे नाव व हवी असलेली सेवा निवडा — थेट आमच्या WhatsApp वर मेसेज तयार होईल.</p>
+
+            <form id="psQuickInquiryForm" onsubmit="psSendCustomWhatsApp(event)">
+              <div class="mb-3">
+                <label for="psCustomerName" class="form-label fw-bold small">तुमचे पूर्ण नाव (Your Name) *</label>
+                <input type="text" class="form-control border-2" style="border-color:#D9C83B; border-radius:12px;" id="psCustomerName" placeholder="उदा. राहुल पाटील" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="psSelectedService" class="form-label fw-bold small">कोणती सेवा हवी आहे? (Select Service) *</label>
+                <select class="form-select border-2" style="border-color:#D9C83B; border-radius:12px; font-weight:600;" id="psSelectedService" required>
+                  <option value="">-- सेवा निवडा --</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="psCustomerNote" class="form-label fw-bold small">अतिरिक्त माहिती (Optional Note)</label>
+                <textarea class="form-control border-2" style="border-color:#D9C83B; border-radius:12px;" id="psCustomerNote" rows="2" placeholder="उदा. अर्ज कधीपर्यंत हवा आहे किंवा इतर प्रश्न..."></textarea>
+              </div>
+
+              <button type="submit" class="ps-btn-whatsapp w-100 justify-content-center py-3">
+                <i class="bi bi-whatsapp fs-5"></i>
+                <span>WhatsApp वर चौकशी पाठवा (8087010558)</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="ps-footer">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-7">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="badge px-2 py-1 fw-black" style="background-color:#C8191E; color:#FFFFFF; font-size:0.95rem;">SB</span>
+            <span class="fw-bolder fs-5" style="color:#F7EB6B;">SB ऑनलाईन सर्व्हिसेस — ग्राहक सेवा केंद्र</span>
+          </div>
+          <p class="small mb-2 fw-semibold" style="color:#FFFFFF;">
+            <i class="bi bi-geo-alt-fill me-1" style="color:#F7EB6B;"></i>
+            पत्ता: पंचायत समिती समोर, 3 नं शाळा, चाळीसगाव (Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon)
+          </p>
+          <p class="small mb-0" style="color:#E2DC9B;">
+            आपले सरकार • CSC e-Governance • MahaOnline • AADHAAR सेवा केंद्र. सर्व ऑनलाईन आणि शासकीय सेवा एकाच ठिकाणी.
+          </p>
+        </div>
+        <div class="col-md-5 text-md-end">
+          <div class="fw-bold fs-5" style="color:#25D366;">
+            <i class="bi bi-telephone-fill me-1"></i> 8087010558
+          </div>
+          <div class="small mt-1" style="color:#B8B27A;">© २०२६ SB ऑनलाईन सर्व्हिसेस. सर्व हक्क राखीव.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BOTTOM-RIGHT WHATSAPP & CALL BUTTONS (MOBILE VIEW) -->
+  <div class="ps-floating-actions">
+    <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%AC%E0%A4%BE%E0%A4%AC%E0%A4%A4%20%E0%A4%AE%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%80%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener noreferrer" class="ps-fab-btn ps-fab-whatsapp" aria-label="WhatsApp वर संपर्क करा">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    <a href="tel:+918087010558" class="ps-fab-btn ps-fab-call" aria-label="कॉल करा 8087010558">
+      <i class="bi bi-telephone-fill"></i>
+    </a>
+  </div>
+
+  <!-- DOCUMENT CHECKLIST & 1-CLICK WHATSAPP MODAL -->
+  <div class="modal fade" id="psServiceDetailModal" tabindex="-1" aria-labelledby="psModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+        <div class="modal-header ps-modal-header">
+          <div>
+            <span class="badge rounded-pill mb-1" style="background-color:#F7EB6B; color:#141414;" id="psModalCategoryBadge">सेवा तपशील</span>
+            <h5 class="modal-title fw-bolder" id="psModalTitle">सेवेचे नाव</h5>
+            <div class="small" style="color:#FDF8C4;" id="psModalSubtitle">Service English Title</div>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 bg-white">
+          <p class="fw-semibold text-dark mb-3" id="psModalDesc"></p>
+
+          <h6 class="fw-bolder mb-2" style="color:#C8191E;">
+            <i class="bi bi-file-earmark-check-fill me-1"></i> आवश्यक कागदपत्रे (Required Documents):
+          </h6>
+          <div id="psModalDocsList" class="mb-4"></div>
+
+          <div class="d-grid gap-2">
+            <a id="psModalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp justify-content-center py-3">
+              <i class="bi bi-whatsapp fs-5"></i>
+              <span>या सेवेसाठी WhatsApp वर अर्ज करा</span>
+            </a>
+            <a href="tel:+918087010558" class="btn fw-bold py-2 rounded-3" style="background-color:#FDF8C4; border:2px solid #C8191E; color:#141414;">
+              <i class="bi bi-telephone-fill me-1" style="color:#C8191E;"></i> शंका असल्यास कॉल करा: 8087010558
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL 21 DIVYANG / UDID DISABILITY TYPES POPUP MODAL -->
+  <div class="modal fade" id="psUdidTypesModal" tabindex="-1" aria-labelledby="psUdidModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+        <div class="modal-header ps-modal-header">
+          <div>
+            <span class="badge rounded-pill mb-1" style="background-color:#F7EB6B; color:#141414;">दिव्यांग व्यक्ती अधिकार अधिनियम २०१६ नुसार</span>
+            <h5 class="modal-title fw-bolder" id="psUdidModalTitle">दिव्यांगत्वाचे २१ प्रकार (UDID - Handicap)</h5>
+            <div class="small" style="color:#FDF8C4;">सर्व २१ प्रकारच्या दिव्यांग प्रमाणपत्र व UDID कार्डची कामे करून मिळेल</div>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-3 p-md-4 bg-white">
+          <div class="row g-2">
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">शारीरिक दिव्यांगता (अस्थिव्यंग)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Locomotor Disability</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">२</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">कुष्ठरोग-मुक्त</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Leprosy Cured Persons</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">३</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">मेंदू पक्षाघात</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Cerebral Palsy</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">४</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">शारीरिक वाढ खुंटणे</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Dwarfism</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">५</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">स्नायूंची विकृती</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Dystrophy</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">६</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">आम्ल हल्ला बाधित</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Acid Attack Victims</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">७</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">दृष्टिदोष</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Blindness</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">८</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">दृष्टि क्षीणता</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Low-vision</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">९</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">कर्ण बधीरता</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Hearing Impairment / Deaf</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१०</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">ऐकण्यास कठीण जाणे</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Hard of Hearing</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">११</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">वाचा व भाषा दोष</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Speech and Language Disability</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१२</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">बौद्धिक दिव्यांगता</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Intellectual Disability</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१३</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">अध्ययन अक्षमता</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Specific Learning Disability</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१४</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">स्वमग्नता</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Autism Spectrum Disorder</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१५</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">मानसिक आजार</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Mental Illness</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१६</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">मज्जासंस्थेचे जुने आजार (Multiple Sclerosis)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Chronic Neurological Condition</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१७</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">मज्जासंस्थेचे जुने आजार (Parkinson's)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Chronic Neurological Condition</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१८</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">रक्त विकार संबंधित आजार (Haemophilia)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Blood Disorder - Haemophilia</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">१९</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">रक्त विकार संबंधित आजार (Thalassemia)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Blood Disorder - Thalassemia</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">२०</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">रक्त विकार संबंधित आजार (Sicklecell Disease)</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Blood Disorder - Sicklecell Disease</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="ps-udid-type-item">
+                <span class="ps-udid-num-badge">२१</span>
+                <div>
+                  <div class="fw-bold small" style="color:#141414;">बहुविकलांगत</div>
+                  <div class="text-muted" style="font-size:0.75rem; font-family:'Poppins',sans-serif;">Multiple Disability</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer bg-light d-flex flex-nowrap align-items-center justify-content-between gap-2 p-2 p-sm-3">
+          <a href="tel:+918087010558" class="btn fw-bold rounded-pill px-2 px-sm-3 py-2 flex-fill text-center text-nowrap" style="background-color:#141414; color:#F7EB6B; font-size:0.82rem;">
+            <i class="bi bi-telephone-fill me-1"></i> 8087010558
+          </a>
+          <a href="https://wa.me/918087010558?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20SB%20%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88%E0%A4%A8%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%8D%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%B8%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%97%20(UDID%20-%20Handicap)%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80%20%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%20%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%9A%E0%A4%BE%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener noreferrer" class="ps-btn-whatsapp rounded-pill py-2 px-2 px-sm-3 flex-fill justify-content-center text-nowrap" style="font-size:0.82rem;">
+            <i class="bi bi-whatsapp"></i> WhatsApp अर्ज
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Complete Application Logic -->
+  <script>
+    const PS_WHATSAPP_NUMBER = "918087010558";
+    const PS_PHONE_DISPLAY = "8087010558";
+
+    const psServicesData = [
+      {
+        id: 1,
+        mr: "आयुष्मान भारत कार्ड",
+        en: "Ayushman Bharat Card (PM-JAY)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "५ लाख रुपयांपर्यंत मोफत आरोग्य उपचारासाठी अधिकृत आयुष्मान भारत गोल्डन कार्ड नोंदणी व पीव्हीसी प्रिंट.",
+        docs: ["आधार कार्ड (मोबाईल नंबर लिंक असलेले)", "रेशन कार्ड (शिधापत्रिका)", "चालू मोबाईल नंबर"]
+      },
+      {
+        id: 2,
+        mr: "आभा कार्ड",
+        en: "ABHA Health ID Card",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "डिजिटल हेल्थ आयडी (ABHA) कार्ड त्वरित तयार करून प्रिंट मिळेल.",
+        docs: ["आधार कार्ड", "आधारशी लिंक असलेला मोबाईल नंबर"]
+      },
+      {
+        id: 3,
+        mr: "ई-श्रम कार्ड",
+        en: "e-Shram Card (UWIN)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "असंघटित कामगारांसाठी शासकीय विमा व योजनांचा लाभ मिळवण्यासाठी ई-श्रम कार्ड नोंदणी.",
+        docs: ["आधार कार्ड", "बँक पासबुक झेरॉक्स", "मोबाईल नंबर"]
+      },
+      {
+        id: 4,
+        mr: "उद्योग आधार",
+        en: "Udyam / Udyog Aadhaar Registration",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "लघु व मध्यम व्यवसायांसाठी शासकीय उद्यम आधार नोंदणी प्रमाणपत्र.",
+        docs: ["आधार कार्ड", "पॅन कार्ड", "बँक पासबुक", "व्यवसायाचे नाव व पत्ता तपशील"]
+      },
+      {
+        id: 5,
+        mr: "लॅमिनेशन",
+        en: "Document & Card Lamination",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "सर्व आकारांच्या कागदपत्रांचे व ओळखपत्रांचे मजबूत थर्मल लॅमिनेशन.",
+        docs: ["मूळ कागदपत्र किंवा कार्ड"]
+      },
+      {
+        id: 6,
+        mr: "कलर झेरॉक्स",
+        en: "High-Quality Color Xerox",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "उच्च दर्जाची स्पष्ट कलर झेरॉक्स व दस्तऐवज प्रिंटिंग.",
+        docs: ["मूळ कागदपत्र किंवा PDF फाईल"]
+      },
+      {
+        id: 7,
+        mr: "कास्ट सर्टिफिकेट",
+        en: "Caste Certificate (जातीचा दाखला)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "आपले सरकार पोर्टलद्वारे अधिकृत जातीचा दाखला ऑनलाईन अर्ज.",
+        docs: ["आधार कार्ड व रेशन कार्ड", "शाळा सोडल्याचा दाखला (LC) / बोनाफाईड", "वडिलांचा किंवा चुलत्याचा जातीचा पुरावा", "आजोबांचा शाळेचा दाखला", "पासपोर्ट साईज फोटो"]
+      },
+      {
+        id: 8,
+        mr: "उत्पन्न दाखला",
+        en: "Income Certificate (१ वर्ष / ३ वर्ष)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "शैक्षणिक सवलती व शासकीय योजनांसाठी तहसीलदार उत्पन्न दाखला.",
+        docs: ["आधार कार्ड", "रेशन कार्ड", "तलाठी उत्पन्न अहवाल / पगार स्लिप", "पासपोर्ट फोटो"]
+      },
+      {
+        id: 9,
+        mr: "डोमोसिल",
+        en: "Domicile & Nationality Certificate",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "अधिवास व राष्ट्रीयत्व प्रमाणपत्र (वय, राष्ट्रीयत्व आणि अधिवास दाखला).",
+        docs: ["आधार कार्ड व रेशन कार्ड", "शाळा सोडल्याचा दाखला (LC) / जन्म दाखला", "रहिवासी पुरावा (वीज बिल / घरपट्टी)", "पासपोर्ट फोटो"]
+      },
+      {
+        id: 10,
+        mr: "नॉनक्रिमिलिअर",
+        en: "Non-Creamy Layer Certificate",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "OBC / VJNT / SBC प्रवर्गासाठी नॉन-क्रिमीलेयर प्रमाणपत्र नोंदणी.",
+        docs: ["आधार कार्ड व रेशन कार्ड", "जातीचा दाखला", "मागील ३ वर्षांचे उत्पन्न दाखले", "शाळा सोडल्याचा दाखला (LC)", "फोटो"]
+      },
+      {
+        id: 11,
+        mr: "व्यलिडिटी",
+        en: "Caste Validity (जात पडताळणी)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "शैक्षणिक व नोकरीसाठी जात वैधता प्रमाणपत्र (BARTI / महाऑनलाईन) अर्ज.",
+        docs: ["जातीचा दाखला", "अर्जदाराचा व वडिलांचा शाळा सोडल्याचा दाखला", "१९५० / १९६१ / १९६७ पूर्वीचा जातीचा पुरावा", "कॉलेज / ऑफिसचे पत्र", "वंशावळ शपथपत्र"]
+      },
+      {
+        id: 12,
+        mr: "शॉप ॲक्ट लायसन",
+        en: "Shop Act License (Gumasta)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "दुकान व व्यावसायिक आस्थापनांसाठी महाराष्ट्र शॉप ॲक्ट नोंदणी प्रमाणपत्र.",
+        docs: ["आधार कार्ड व पॅन कार्ड", "दुकानाच्या नावाचा बोर्ड फोटो", "दुकानाचे वीज बिल / भाडेकरार", "पासपोर्ट फोटो"]
+      },
+      {
+        id: 13,
+        mr: "बायोडाटा / रिझुम",
+        en: "Biodata & Professional Resume",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "नोकरीसाठी आकर्षक रिझुम (CV) व विवाहासाठी मराठी/इंग्रजी बायोडाटा डिझाईन व प्रिंट.",
+        docs: ["शैक्षणिक पात्रता व अनुभव तपशील", "वैयक्तिक माहिती व फोटो"]
+      },
+      {
+        id: 14,
+        mr: "७/१२ डिजीटल",
+        en: "Digital 7/12 Land Extract (डिजिटल स्वाक्षरीत)",
+        category: "land",
+        categoryLabel: "जमीन व ७/१२",
+        desc: "महाभूलेख पोर्टलवरून कायदेशीर डिजिटल स्वाक्षरीत ७/१२ उतारा त्वरित मिळेल.",
+        docs: ["जिल्हा, तालुका, गावाचे नाव", "गट क्रमांक / सर्व्हे नंबर"]
+      },
+      {
+        id: 15,
+        mr: "झेरॉक्स",
+        en: "Black & White Xerox / Photocopy",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "सर्व प्रकारच्या कागदपत्रांची जलद व स्वच्छ झेरॉक्स प्रत.",
+        docs: ["मूळ कागदपत्रे"]
+      },
+      {
+        id: 16,
+        mr: "पॅन कार्ड",
+        en: "New PAN Card & Correction (NSDL / UTI)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "नवीन पॅन कार्ड काढणे, नावात/जन्मतारखेत दुरुस्ती करणे व ई-पॅन कार्ड प्रिंट.",
+        docs: ["आधार कार्ड", "मतदान कार्ड किंवा शाळेचा दाखला", "२ पासपोर्ट साईज फोटो", "स्वाक्षरी (Signature)", "मोबाईल नंबर व ई-मेल आयडी"]
+      },
+      {
+        id: 17,
+        mr: "आधार कार्ड प्रिंट",
+        en: "Aadhaar Card Download & PVC Print",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "स्मार्ट कार्ड / लॅमिनेटेड कलर आधार कार्ड प्रिंट व ई-आधार डाउनलोड.",
+        docs: ["आधार नंबर किंवा नोंदणी पावती (EID)", "आधारशी लिंक मोबाईल नंबर (OTP साठी)"]
+      },
+      {
+        id: 18,
+        mr: "स्कॉलरशिप फार्म",
+        en: "MahaDBT & NSP Scholarship Form",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "सर्व महाविद्यालयीन व शालेय विद्यार्थ्यांसाठी MahaDBT शिष्यवृत्ती अर्ज भरणे.",
+        docs: ["आधार कार्ड (बँक खात्याशी NPCI लिंक)", "जातीचा व उत्पन्नाचा दाखला", "मागील वर्षाची गुणपत्रिका (Marksheet)", "बोनाफाईड व फी पावती"]
+      },
+      {
+        id: 19,
+        mr: "पी.एम.किसान योजना",
+        en: "PM-Kisan Samman Nidhi & e-KYC",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "शेतकरी सन्मान निधी नवीन नोंदणी, e-KYC पूर्ण करणे व हप्ता स्टेटस तपासणी.",
+        docs: ["आधार कार्ड", "डिजिटल ७/१२ व ८-अ उतारा", "बँक पासबुक", "मोबाईल नंबर"]
+      },
+      {
+        id: 20,
+        mr: "मोबाईल प्रिंट",
+        en: "Direct Mobile / WhatsApp Document Print",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "तुमच्या मोबाईल किंवा WhatsApp वरील PDF, तिकीट व फोटो त्वरित प्रिंट करून मिळतील.",
+        docs: ["WhatsApp किंवा ई-मेलद्वारे फाईल पाठवा"]
+      },
+      {
+        id: 21,
+        mr: "ऑनलाईन वारस नोंदणी",
+        en: "Online Heirship Registration (ई-हक्क)",
+        category: "land",
+        categoryLabel: "जमीन व ७/१२",
+        desc: "मयत खातेदाराच्या जमिनीवर वारसांची नावे लावण्यासाठी ई-हक्क प्रणालीद्वारे ऑनलाईन अर्ज.",
+        docs: ["मृत्यूचा दाखला", "सर्व वारसांचे आधार कार्ड", "७/१२ व ८-अ उतारा", "वारस शपथपत्र / तलाठी अहवाल"]
+      },
+      {
+        id: 22,
+        mr: "वीज बील भरणा",
+        en: "MSEDCL Electricity Bill Payment",
+        category: "banking",
+        categoryLabel: "बिल भरणा",
+        desc: "महावितरण घरगुती व व्यावसायिक वीज बिल भरणा व अधिकृत डिजिटल पावती.",
+        docs: ["जुने वीज बिल किंवा १२ अंकी ग्राहक क्रमांक (Consumer Number)"]
+      },
+      {
+        id: 23,
+        mr: "अर्जंट पासपोर्ट साईज फोटो",
+        en: "Urgent Passport Size Photo (5 Mins)",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "शासकीय अर्ज, पासपोर्ट व आयडी कार्डसाठी अवघ्या ५ मिनिटांत अर्जंट पासपोर्ट साईज फोटो प्रिंट.",
+        docs: ["थेट केंद्रावर फोटो काढून मिळेल किंवा मोबाईल फोटो प्रिंट"]
+      },
+      {
+        id: 24,
+        mr: "खाते उतारा",
+        en: "Khate Utara (जमीन खाते उतारा)",
+        category: "land",
+        categoryLabel: "जमीन व ७/१२",
+        desc: "शेतकऱ्याच्या नावावरील एकूण जमिनीचा अधिकृत खाते उतारा प्रिंट.",
+        docs: ["खातेदाराचे नाव किंवा खाते क्रमांक / गट क्रमांक"]
+      },
+      {
+        id: 25,
+        mr: "इलेक्शन कार्ड",
+        en: "Election Card / Voter ID Services",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "नवीन मतदान ओळखपत्र नोंदणी, नाव/पत्ता दुरुस्ती व रंगीत मतदान कार्ड प्रिंट.",
+        docs: ["आधार कार्ड व जन्मतारखेचा पुरावा", "पासपोर्ट साईज फोटो", "रहिवासी पुरावा (वीज बिल / रेशन कार्ड)"]
+      },
+      {
+        id: 26,
+        mr: "महा आयडी कार्ड",
+        en: "Maha ID Card (महाआयडी कार्ड)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "शासकीय योजना व सेवांसाठी अधिकृत महा आयडी कार्ड नोंदणी व पीव्हीसी प्रिंट.",
+        docs: ["आधार कार्ड", "आधारशी लिंक मोबाईल नंबर", "पासपोर्ट फोटो"]
+      },
+      {
+        id: 27,
+        mr: "फार्मर आयडी कार्ड",
+        en: "Farmer ID Card (Agristack शेतकरी ओळखपत्र)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "शेतकरी ओळखपत्र (Farmer ID / Agristack) नोंदणी व डिजिटल कार्ड प्रिंट.",
+        docs: ["आधार कार्ड (मोबाईल लिंक)", "डिजिटल ७/१२ उतारा", "मोबाईल नंबर"]
+      },
+      {
+        id: 28,
+        mr: "ज्येष्ठ नागरिक कार्ड",
+        en: "Senior Citizen Card (ज्येष्ठ नागरिक ओळखपत्र)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "६० वर्षांवरील ज्येष्ठ नागरिकांसाठी शासकीय सवलतींकरिता अधिकृत ज्येष्ठ नागरिक कार्ड.",
+        docs: ["आधार कार्ड", "वयाचा पुरावा (शाळा सोडल्याचा दाखला / पॅन कार्ड)", "२ पासपोर्ट साईज फोटो", "रक्तगट (Blood Group) माहिती"]
+      },
+      {
+        id: 29,
+        mr: "डिजिटल रेशन कार्ड",
+        en: "Digital Ration Card (डिजिटल शिधापत्रिका)",
+        category: "cards",
+        categoryLabel: "कार्ड व योजना",
+        desc: "नवीन रेशन कार्ड, नाव समाविष्ट/कमी करणे व डिजिटल स्मार्ट रेशन कार्ड डाउनलोड आणि प्रिंट.",
+        docs: ["सर्व सदस्यांचे आधार कार्ड", "जुने रेशन कार्ड / रेशन कार्ड नंबर", "उत्पन्नाचा दाखला व रहिवासी पुरावा", "आधार लिंक मोबाईल नंबर"]
+      },
+      {
+        id: 30,
+        mr: "गॅझेट प्रमाणपत्र (राजपत्र)",
+        en: "Gazette Certificate (Name / DOB Change)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "नावात बदल, जन्मतारीख किंवा धर्मात बदल करण्यासाठी अधिकृत महाराष्ट्र शासन राजपत्र (Gazette) नोंदणी.",
+        docs: ["आधार कार्ड व पॅन कार्ड", "शाळा सोडल्याचा दाखला (LC) / जन्म दाखला", "पासपोर्ट साईज फोटो", "विवाह प्रमाणपत्र (विवाहा नंतर नाव बदल असल्यास)"]
+      },
+      {
+        id: 31,
+        mr: "विवाह नोंदणी प्रमाणपत्र",
+        en: "Marriage Certificate (विवाह दाखला)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "नवविवाहित दाम्पत्यांसाठी अधिकृत शासकीय विवाह नोंदणी प्रमाणपत्र (Marriage Certificate) ऑनलाईन अर्ज.",
+        docs: ["वर व वधूचे आधार कार्ड व जन्मतारखेचा पुरावा", "लग्नाची पत्रिका व लग्नाचे फोटो", "वर, वधू व ३ साक्षीदारांचे पासपोर्ट फोटो व आधार कार्ड"]
+      },
+      {
+        id: 32,
+        mr: "स्टॅम्प टायपिंग व नोटरी",
+        en: "Stamp Typing & Notary Services",
+        category: "print",
+        categoryLabel: "झेरॉक्स व ऑफिस",
+        desc: "सर्व प्रकारचे प्रतिज्ञापत्र (Affidavit), करारनामा, संमतीपत्र, स्टॅम्प पेपर टायपिंग व नोटरी कामकाज करून मिळेल.",
+        docs: ["अर्जदाराचे आधार कार्ड व पॅन कार्ड", "करारनामा / प्रतिज्ञापत्रासाठी आवश्यक तपशील व पुरावे", "संबंधित व्यक्तींचे फोटो व साक्षीदार माहिती"]
+      },
+      {
+        id: 33,
+        mr: "हयातीचा दाखला / जीवन प्रमाणपत्र",
+        en: "Life Certificate (Jeevan Pramaan)",
+        category: "certificates",
+        categoryLabel: "शासकीय दाखले",
+        desc: "पेन्शनधारकांसाठी (निवृत्तीवेतनधारक) बायोमेट्रिक डिजिटल हयातीचा दाखला / जीवन प्रमाणपत्र (Jeevan Pramaan) ऑनलाईन नोंदणी.",
+        docs: ["आधार कार्ड", "पेन्शन पेमेंट ऑर्डर (PPO) नंबर", "बँक खाते पासबुक / पेन्शन खाते तपशील", "मोबाईल नंबर (OTP साठी)"]
+      }
+    ];
+
+    let psCurrentCategory = "all";
+    let psSearchQuery = "";
+
+    function psShowToast(message) {
+      const toastEl = document.getElementById("psToast");
+      if (!toastEl) return;
+      toastEl.textContent = message;
+      toastEl.style.display = "block";
+      clearTimeout(window.psToastTimer);
+      window.psToastTimer = setTimeout(() => {
+        toastEl.style.display = "none";
+      }, 3200);
+    }
+
+    function psCopyPhoneNumber() {
+      const tempInput = document.createElement("input");
+      tempInput.value = PS_PHONE_DISPLAY;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+        psShowToast("नंबर कॉपी झाला: 8087010558");
+      } catch (err) {
+        psShowToast("नंबर: 8087010558");
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function psGetWhatsAppUrl(serviceNameMr) {
+      const msg = `नमस्कार SB ऑनलाईन सर्व्हिसेस, मला "${serviceNameMr}" या सेवेसाठी अर्ज करायचा आहे. कृपया कागदपत्रांची माहिती द्या.`;
+      return `https://wa.me/${PS_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function psRenderServices() {
+      const gridEl = document.getElementById("psServicesGrid");
+      const emptyEl = document.getElementById("psEmptyState");
+      const countBadge = document.getElementById("psServiceCountBadge");
+      if (!gridEl) return;
+
+      const filtered = psServicesData.filter((item) => {
+        const matchesCat = psCurrentCategory === "all" || item.category === psCurrentCategory;
+        const q = psSearchQuery.trim().toLowerCase();
+        const matchesQuery =
+          !q ||
+          item.mr.toLowerCase().includes(q) ||
+          item.en.toLowerCase().includes(q) ||
+          item.categoryLabel.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      });
+
+      if (countBadge) {
+        countBadge.textContent = `दाखवलेल्या सेवा: ${filtered.length} / ${psServicesData.length}`;
+      }
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = "";
+        emptyEl.classList.remove("d-none");
+        return;
+      }
+
+      emptyEl.classList.add("d-none");
+      gridEl.innerHTML = filtered
+        .map(
+          (service) => `
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="ps-service-card" onclick="psOpenServiceModal(${service.id})" role="button" tabindex="0">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="ps-service-number">#${service.id}</span>
+                  <span class="badge rounded-pill" style="background-color:#FDF8C4; color:#521438; border:1px solid #E3D34A; font-size:0.7rem;">
+                    ${service.categoryLabel}
+                  </span>
+                </div>
+                <div class="d-flex align-items-start gap-2">
+                  <span class="ps-star-bullet">✱</span>
+                  <div>
+                    <h3 class="ps-service-title-mr">${service.mr}</h3>
+                    <div class="ps-service-title-en">${service.en}</div>
+                  </div>
+                </div>
+              </div>
+              <div class="ps-card-action-row">
+                <button type="button" class="ps-mini-doc-btn" onclick="event.stopPropagation(); psOpenServiceModal(${service.id});">
+                  <i class="bi bi-file-text me-1"></i> कागदपत्रे
+                </button>
+                <a href="${psGetWhatsAppUrl(service.mr)}" target="_blank" rel="noopener noreferrer" class="ps-mini-wa-btn" onclick="event.stopPropagation();">
+                  <i class="bi bi-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function psPopulateInquirySelect() {
+      const selectEl = document.getElementById("psSelectedService");
+      if (!selectEl) return;
+      selectEl.innerHTML =
+        `<option value="">-- सेवा निवडा --</option>` +
+        psServicesData
+          .map((s) => `<option value="${s.mr} (${s.en})">#${s.id} - ${s.mr} (${s.en})</option>`)
+          .join("");
+    }
+
+    function psOpenServiceModal(serviceId) {
+      const service = psServicesData.find((s) => s.id === serviceId);
+      if (!service) return;
+
+      document.getElementById("psModalCategoryBadge").textContent = `#${service.id} • ${service.categoryLabel}`;
+      document.getElementById("psModalTitle").textContent = service.mr;
+      document.getElementById("psModalSubtitle").textContent = service.en;
+      document.getElementById("psModalDesc").textContent = service.desc;
+
+      const docsListEl = document.getElementById("psModalDocsList");
+      docsListEl.innerHTML = service.docs
+        .map(
+          (doc) => `
+          <div class="d-flex align-items-center gap-2 p-2 mb-2 rounded-3" style="background-color:#FFFDF2; border:1px solid #E5D65C; font-weight:600; font-size:0.9rem;">
+            <i class="bi bi-check-circle-fill flex-shrink-0" style="color:#16803C;"></i>
+            <span>${doc}</span>
+          </div>
+        `
+        )
+        .join("");
+
+      const waLink = document.getElementById("psModalWaLink");
+      waLink.href = psGetWhatsAppUrl(service.mr);
+
+      const modalEl = document.getElementById("psServiceDetailModal");
+      if (modalEl && window.bootstrap) {
+        const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
+        modalInstance.show();
+      }
+    }
+
+    function psResetFilters() {
+      psCurrentCategory = "all";
+      psSearchQuery = "";
+      const searchInput = document.getElementById("psServiceSearch");
+      if (searchInput) searchInput.value = "";
+      document.querySelectorAll("#psCategoryButtons .ps-cat-btn").forEach((btn) => {
+        btn.classList.toggle("ps-active", btn.dataset.category === "all");
+      });
+      psRenderServices();
+    }
+
+    function psSendCustomWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById("psCustomerName").value.trim();
+      const service = document.getElementById("psSelectedService").value.trim();
+      const note = document.getElementById("psCustomerNote").value.trim();
+
+      let message = `नमस्कार SB ऑनलाईन सर्व्हिसेस,\nनाव: ${name}\nहवी असलेली सेवा: ${service}`;
+      if (note) {
+        message += `\nअतिरिक्त माहिती: ${note}`;
+      }
+
+      const url = `https://wa.me/${PS_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      psRenderServices();
+      psPopulateInquirySelect();
+
+      const searchInput = document.getElementById("psServiceSearch");
+      if (searchInput) {
+        searchInput.addEventListener("input", (e) => {
+          psSearchQuery = e.target.value;
+          psRenderServices();
+        });
+      }
+
+      document.querySelectorAll("#psCategoryButtons .ps-cat-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          psCurrentCategory = btn.dataset.category || "all";
+          document.querySelectorAll("#psCategoryButtons .ps-cat-btn").forEach((b) => b.classList.remove("ps-active"));
+          btn.classList.add("ps-active");
+          psRenderServices();
+        });
+      });
+
+      const navToggler = document.getElementById("psNavToggler");
+      const navMenu = document.getElementById("psNavMenu");
+      if (navToggler && navMenu) {
+        navToggler.addEventListener("click", () => {
+          const isOpen = navMenu.classList.toggle("ps-menu-open");
+          navToggler.classList.toggle("ps-open", isOpen);
+          navToggler.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        navMenu.querySelectorAll("a.ps-nav-link").forEach((link) => {
+          link.addEventListener("click", () => {
+            navMenu.classList.remove("ps-menu-open");
+            navToggler.classList.remove("ps-open");
+            navToggler.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
