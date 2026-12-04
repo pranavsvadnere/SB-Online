@@ -1,20 +1,81 @@
-# SB Online Services
+# SB Online Services — CSC Center & Aaple Sarkar Kendra, Chalisgaon
 
-> SB Online Services (SB ऑनलाईन सर्व्हिसेस) is a customer service centre in Chalisgaon, Maharashtra, India. Its website lists CSC and Aaple Sarkar services, assistance with UDID and PAN cards, and other online services.
+> SB Online Services (SB ऑनलाईन सर्व्हिसेस) is an authorized CSC e-Governance, Aaple Sarkar Kendra, and Customer Service Center (ग्राहक सेवा केंद्र) located Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon, Maharashtra, India. It provides 34+ government certificates, UDID disability cards, PAN cards, Digital 7/12 land extracts, Ayushman Bharat & ABHA health cards, electricity bill payments, passport-size photos, and office/notary services under one roof.
 
-## Business details
+## Business Details & Contact
 
-- Address: Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon, Maharashtra, India.
-- Phone and WhatsApp: +91 80870 10558
-- Hours listed on the website: Monday to Sunday, 9:00 AM to 8:30 PM. Please call to confirm.
+- **Business Name**: SB Online Services (SB ऑनलाईन सर्व्हिसेस)
+- **Center Type**: CSC Center (CSC e-Governance), Aaple Sarkar Kendra, MahaOnline & Digital Seva Center
+- **Address**: Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon, Maharashtra, India
+- **Phone & WhatsApp**: +91 80870 10558 (8087010558)
+- **Opening Hours**: Monday to Sunday, 9:00 AM to 8:30 PM (Open all 7 days)
+- **Languages Supported**: Marathi, Hindi, English
+- **Website**: https://sbonlinecsn.netlify.app/
+- **Google Maps**: https://maps.app.goo.gl/YNfhJZRBbxy5vbhW7?g_st=ac
 
-## Services listed on the website
+## Special Highlighted Service: Divyang (UDID - Handicap) Card & Certificate
 
-- UDID card registration, corrections and card printing.
-- PAN card services and government certificates.
-- Digital 7/12 land records, Ayushman Bharat and ABHA cards.
-- Electricity bill payment, photocopying and passport-size photo printing.
+- **Divyang UDID Card Registration, Correction & Printing (दिव्यांग UDID कार्ड व प्रमाणपत्र)**: Complete assistance for all 21 recognized disability categories under the Rights of Persons with Disabilities Act, 2016 (Locomotor Disability, Cerebral Palsy, Leprosy Cured, Dwarfism, Muscular Dystrophy, Acid Attack Victims, Blindness, Low-vision, Hearing Impairment/Deaf, Hard of Hearing, Speech & Language Disability, Intellectual Disability, Specific Learning Disability, Autism Spectrum Disorder, Mental Illness, Multiple Sclerosis, Parkinson's Disease, Haemophilia, Thalassemia, Sickle Cell Disease, Multiple Disability).
+- **Required Documents**: Aadhaar Card with linked mobile number, Passport-size photo, Old disability certificate (if available).
 
-## Website
+## Complete Directory of Online & Citizen Services (33+ Services)
 
-- [SB Online Services homepage](https://sbonlinecsn.netlify.app/): Business information, service list, contact details and location.
+### Government Certificates & Licenses (शासकीय दाखले)
+
+- **Udyam / Udyog Aadhaar Registration / उद्योग आधार**: लघु व मध्यम व्यवसायांसाठी शासकीय उद्यम आधार नोंदणी प्रमाणपत्र. (Required documents: आधार कार्ड, पॅन कार्ड, बँक पासबुक, व्यवसायाचे नाव व पत्ता तपशील)
+- **Caste Certificate (जातीचा दाखला) / कास्ट सर्टिफिकेट**: आपले सरकार पोर्टलद्वारे अधिकृत जातीचा दाखला ऑनलाईन अर्ज. (Required documents: आधार कार्ड व रेशन कार्ड, शाळा सोडल्याचा दाखला (LC) / बोनाफाईड, वडिलांचा किंवा चुलत्याचा जातीचा पुरावा, आजोबांचा शाळेचा दाखला, पासपोर्ट साईज फोटो)
+- **Income Certificate (१ वर्ष / ३ वर्ष) / उत्पन्न दाखला**: शैक्षणिक सवलती व शासकीय योजनांसाठी तहसीलदार उत्पन्न दाखला. (Required documents: आधार कार्ड, रेशन कार्ड, तलाठी उत्पन्न अहवाल / पगार स्लिप, पासपोर्ट फोटो)
+- **Domicile & Nationality Certificate / डोमोसिल**: अधिवास व राष्ट्रीयत्व प्रमाणपत्र (वय, राष्ट्रीयत्व आणि अधिवास दाखला). (Required documents: आधार कार्ड व रेशन कार्ड, शाळा सोडल्याचा दाखला (LC) / जन्म दाखला, रहिवासी पुरावा (वीज बिल / घरपट्टी), पासपोर्ट फोटो)
+- **Non-Creamy Layer Certificate / नॉनक्रिमिलिअर**: OBC / VJNT / SBC प्रवर्गासाठी नॉन-क्रिमीलेयर प्रमाणपत्र नोंदणी. (Required documents: आधार कार्ड व रेशन कार्ड, जातीचा दाखला, मागील ३ वर्षांचे उत्पन्न दाखले, शाळा सोडल्याचा दाखला (LC), फोटो)
+- **Caste Validity (जात पडताळणी) / व्यलिडिटी**: शैक्षणिक व नोकरीसाठी जात वैधता प्रमाणपत्र (BARTI / महाऑनलाईन) अर्ज. (Required documents: जातीचा दाखला, अर्जदाराचा व वडिलांचा शाळा सोडल्याचा दाखला, १९५० / १९६१ / १९६७ पूर्वीचा जातीचा पुरावा, कॉलेज / ऑफिसचे पत्र, वंशावळ शपथपत्र)
+- **Shop Act License (Gumasta) / शॉप ॲक्ट लायसन**: दुकान व व्यावसायिक आस्थापनांसाठी महाराष्ट्र शॉप ॲक्ट नोंदणी प्रमाणपत्र. (Required documents: आधार कार्ड व पॅन कार्ड, दुकानाच्या नावाचा बोर्ड फोटो, दुकानाचे वीज बिल / भाडेकरार, पासपोर्ट फोटो)
+- **Senior Citizen Card (ज्येष्ठ नागरिक ओळखपत्र) / ज्येष्ठ नागरिक कार्ड**: ६० वर्षांवरील ज्येष्ठ नागरिकांसाठी शासकीय सवलतींकरिता अधिकृत ज्येष्ठ नागरिक कार्ड. (Required documents: आधार कार्ड, वयाचा पुरावा (शाळा सोडल्याचा दाखला / पॅन कार्ड), २ पासपोर्ट साईज फोटो, रक्तगट (Blood Group) माहिती)
+- **Gazette Certificate (Name / DOB Change) / गॅझेट प्रमाणपत्र (राजपत्र)**: नावात बदल, जन्मतारीख किंवा धर्मात बदल करण्यासाठी अधिकृत महाराष्ट्र शासन राजपत्र (Gazette) नोंदणी. (Required documents: आधार कार्ड व पॅन कार्ड, शाळा सोडल्याचा दाखला (LC) / जन्म दाखला, पासपोर्ट साईज फोटो, विवाह प्रमाणपत्र (विवाहा नंतर नाव बदल असल्यास))
+- **Marriage Certificate (विवाह दाखला) / विवाह नोंदणी प्रमाणपत्र**: नवविवाहित दाम्पत्यांसाठी अधिकृत शासकीय विवाह नोंदणी प्रमाणपत्र (Marriage Certificate) ऑनलाईन अर्ज. (Required documents: वर व वधूचे आधार कार्ड व जन्मतारखेचा पुरावा, लग्नाची पत्रिका व लग्नाचे फोटो, वर, वधू व ३ साक्षीदारांचे पासपोर्ट फोटो व आधार कार्ड)
+- **Life Certificate (Jeevan Pramaan) / हयातीचा दाखला / जीवन प्रमाणपत्र**: पेन्शनधारकांसाठी (निवृत्तीवेतनधारक) बायोमेट्रिक डिजिटल हयातीचा दाखला / जीवन प्रमाणपत्र (Jeevan Pramaan) ऑनलाईन नोंदणी. (Required documents: आधार कार्ड, पेन्शन पेमेंट ऑर्डर (PPO) नंबर, बँक खाते पासबुक / पेन्शन खाते तपशील, मोबाईल नंबर (OTP साठी))
+
+### Land Records & Revenue (जमीन व ७/१२)
+
+- **Digital 7/12 Land Extract (डिजिटल स्वाक्षरीत) / ७/१२ डिजीटल**: महाभूलेख पोर्टलवरून कायदेशीर डिजिटल स्वाक्षरीत ७/१२ उतारा त्वरित मिळेल. (Required documents: जिल्हा, तालुका, गावाचे नाव, गट क्रमांक / सर्व्हे नंबर)
+- **Online Heirship Registration (ई-हक्क) / ऑनलाईन वारस नोंदणी**: मयत खातेदाराच्या जमिनीवर वारसांची नावे लावण्यासाठी ई-हक्क प्रणालीद्वारे ऑनलाईन अर्ज. (Required documents: मृत्यूचा दाखला, सर्व वारसांचे आधार कार्ड, ७/१२ व ८-अ उतारा, वारस शपथपत्र / तलाठी अहवाल)
+- **Khate Utara (जमीन खाते उतारा) / खाते उतारा**: शेतकऱ्याच्या नावावरील एकूण जमिनीचा अधिकृत खाते उतारा प्रिंट. (Required documents: खातेदाराचे नाव किंवा खाते क्रमांक / गट क्रमांक)
+
+### Citizen Cards & Government Schemes (कार्ड व योजना)
+
+- **Ayushman Bharat Card (PM-JAY) / आयुष्मान भारत कार्ड**: ५ लाख रुपयांपर्यंत मोफत आरोग्य उपचारासाठी अधिकृत आयुष्मान भारत गोल्डन कार्ड नोंदणी व पीव्हीसी प्रिंट. (Required documents: आधार कार्ड (मोबाईल नंबर लिंक असलेले), रेशन कार्ड (शिधापत्रिका), चालू मोबाईल नंबर)
+- **ABHA Health ID Card / आभा कार्ड**: डिजिटल हेल्थ आयडी (ABHA) कार्ड त्वरित तयार करून प्रिंट मिळेल. (Required documents: आधार कार्ड, आधारशी लिंक असलेला मोबाईल नंबर)
+- **e-Shram Card (UWIN) / ई-श्रम कार्ड**: असंघटित कामगारांसाठी शासकीय विमा व योजनांचा लाभ मिळवण्यासाठी ई-श्रम कार्ड नोंदणी. (Required documents: आधार कार्ड, बँक पासबुक झेरॉक्स, मोबाईल नंबर)
+- **New PAN Card & Correction (NSDL / UTI) / पॅन कार्ड**: नवीन पॅन कार्ड काढणे, नावात/जन्मतारखेत दुरुस्ती करणे व ई-पॅन कार्ड प्रिंट. (Required documents: आधार कार्ड, मतदान कार्ड किंवा शाळेचा दाखला, २ पासपोर्ट साईज फोटो, स्वाक्षरी (Signature), मोबाईल नंबर व ई-मेल आयडी)
+- **Aadhaar Card Download & PVC Print / आधार कार्ड प्रिंट**: स्मार्ट कार्ड / लॅमिनेटेड कलर आधार कार्ड प्रिंट व ई-आधार डाउनलोड. (Required documents: आधार नंबर किंवा नोंदणी पावती (EID), आधारशी लिंक मोबाईल नंबर (OTP साठी))
+- **MahaDBT & NSP Scholarship Form / स्कॉलरशिप फार्म**: सर्व महाविद्यालयीन व शालेय विद्यार्थ्यांसाठी MahaDBT शिष्यवृत्ती अर्ज भरणे. (Required documents: आधार कार्ड (बँक खात्याशी NPCI लिंक), जातीचा व उत्पन्नाचा दाखला, मागील वर्षाची गुणपत्रिका (Marksheet), बोनाफाईड व फी पावती)
+- **PM-Kisan Samman Nidhi & e-KYC / पी.एम.किसान योजना**: शेतकरी सन्मान निधी नवीन नोंदणी, e-KYC पूर्ण करणे व हप्ता स्टेटस तपासणी. (Required documents: आधार कार्ड, डिजिटल ७/१२ व ८-अ उतारा, बँक पासबुक, मोबाईल नंबर)
+- **Election Card / Voter ID Services / इलेक्शन कार्ड**: नवीन मतदान ओळखपत्र नोंदणी, नाव/पत्ता दुरुस्ती व रंगीत मतदान कार्ड प्रिंट. (Required documents: आधार कार्ड व जन्मतारखेचा पुरावा, पासपोर्ट साईज फोटो, रहिवासी पुरावा (वीज बिल / रेशन कार्ड))
+- **Maha ID Card (महाआयडी कार्ड) / महा आयडी कार्ड**: शासकीय योजना व सेवांसाठी अधिकृत महा आयडी कार्ड नोंदणी व पीव्हीसी प्रिंट. (Required documents: आधार कार्ड, आधारशी लिंक मोबाईल नंबर, पासपोर्ट फोटो)
+- **Farmer ID Card (Agristack शेतकरी ओळखपत्र) / फार्मर आयडी कार्ड**: शेतकरी ओळखपत्र (Farmer ID / Agristack) नोंदणी व डिजिटल कार्ड प्रिंट. (Required documents: आधार कार्ड (मोबाईल लिंक), डिजिटल ७/१२ उतारा, मोबाईल नंबर)
+- **Digital Ration Card (डिजिटल शिधापत्रिका) / डिजिटल रेशन कार्ड**: नवीन रेशन कार्ड, नाव समाविष्ट/कमी करणे व डिजिटल स्मार्ट रेशन कार्ड डाउनलोड आणि प्रिंट. (Required documents: सर्व सदस्यांचे आधार कार्ड, जुने रेशन कार्ड / रेशन कार्ड नंबर, उत्पन्नाचा दाखला व रहिवासी पुरावा, आधार लिंक मोबाईल नंबर)
+
+### Utility Bill Payment (बिल भरणा)
+
+- **MSEDCL Electricity Bill Payment / वीज बील भरणा**: महावितरण घरगुती व व्यावसायिक वीज बिल भरणा व अधिकृत डिजिटल पावती. (Required documents: जुने वीज बिल किंवा १२ अंकी ग्राहक क्रमांक (Consumer Number))
+
+### Passport Photo, Xerox, Typing & Notary (झेरॉक्स व ऑफिस)
+
+- **Document & Card Lamination / लॅमिनेशन**: सर्व आकारांच्या कागदपत्रांचे व ओळखपत्रांचे मजबूत थर्मल लॅमिनेशन. (Required documents: मूळ कागदपत्र किंवा कार्ड)
+- **High-Quality Color Xerox / कलर झेरॉक्स**: उच्च दर्जाची स्पष्ट कलर झेरॉक्स व दस्तऐवज प्रिंटिंग. (Required documents: मूळ कागदपत्र किंवा PDF फाईल)
+- **Biodata & Professional Resume / बायोडाटा / रिझुम**: नोकरीसाठी आकर्षक रिझुम (CV) व विवाहासाठी मराठी/इंग्रजी बायोडाटा डिझाईन व प्रिंट. (Required documents: शैक्षणिक पात्रता व अनुभव तपशील, वैयक्तिक माहिती व फोटो)
+- **Black & White Xerox / Photocopy / झेरॉक्स**: सर्व प्रकारच्या कागदपत्रांची जलद व स्वच्छ झेरॉक्स प्रत. (Required documents: मूळ कागदपत्रे)
+- **Direct Mobile / WhatsApp Document Print / मोबाईल प्रिंट**: तुमच्या मोबाईल किंवा WhatsApp वरील PDF, तिकीट व फोटो त्वरित प्रिंट करून मिळतील. (Required documents: WhatsApp किंवा ई-मेलद्वारे फाईल पाठवा)
+- **Urgent Passport Size Photo (5 Mins) / अर्जंट पासपोर्ट साईज फोटो**: शासकीय अर्ज, पासपोर्ट व आयडी कार्डसाठी अवघ्या ५ मिनिटांत अर्जंट पासपोर्ट साईज फोटो प्रिंट. (Required documents: थेट केंद्रावर फोटो काढून मिळेल किंवा मोबाईल फोटो प्रिंट)
+- **Stamp Typing & Notary Services / स्टॅम्प टायपिंग व नोटरी**: सर्व प्रकारचे प्रतिज्ञापत्र (Affidavit), करारनामा, संमतीपत्र, स्टॅम्प पेपर टायपिंग व नोटरी कामकाज करून मिळेल. (Required documents: अर्जदाराचे आधार कार्ड व पॅन कार्ड, करारनामा / प्रतिज्ञापत्रासाठी आवश्यक तपशील व पुरावे, संबंधित व्यक्तींचे फोटो व साक्षीदार माहिती)
+
+## Frequently Asked Questions (Chalisgaon CSC Services)
+
+- **Where is SB Online CSC Center in Chalisgaon?**: Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon, Maharashtra. Call or WhatsApp 8087010558.
+- **Is SB Online Services open on Sunday?**: Yes, it is open Monday to Sunday from 9:00 AM to 8:30 PM.
+- **Can documents be submitted via WhatsApp?**: Yes, customers can inquire and share documents for verification via WhatsApp on +91 80870 10558.
+- **How fast are passport-size photos printed?**: Urgent 3.5cm x 4.5cm 300 DPI passport-size photos are printed in 5 minutes.
+
+## Canonical Links
+
+- [Homepage](https://sbonlinecsn.netlify.app/)
+- [XML Sitemap](https://sbonlinecsn.netlify.app/sitemap.xml)
