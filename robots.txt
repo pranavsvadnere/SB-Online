@@ -1,0 +1,3 @@
+# Allow crawlers to access this public site.
+User-agent: *
+Allow: /

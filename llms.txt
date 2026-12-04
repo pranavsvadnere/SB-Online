@@ -1,0 +1,20 @@
+# SB Online Services
+
+> SB Online Services (SB ऑनलाईन सर्व्हिसेस) is a customer service centre in Chalisgaon, Maharashtra, India. Its website lists CSC and Aaple Sarkar services, assistance with UDID and PAN cards, and other online services.
+
+## Business details
+
+- Address: Opposite Panchayat Samiti, 3 No. Shala, Chalisgaon, Maharashtra, India.
+- Phone and WhatsApp: +91 80870 10558
+- Hours listed on the website: Monday to Sunday, 9:00 AM to 8:30 PM. Please call to confirm.
+
+## Services listed on the website
+
+- UDID card registration, corrections and card printing.
+- PAN card services and government certificates.
+- Digital 7/12 land records, Ayushman Bharat and ABHA cards.
+- Electricity bill payment, photocopying and passport-size photo printing.
+
+## Website
+
+- [SB Online Services homepage](https://sbonlinecsn.netlify.app/): Business information, service list, contact details and location.
